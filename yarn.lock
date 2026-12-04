@@ -662,14 +662,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-proposal-export-default-from@npm:^7.29.7":
-  version: 7.29.7
-  resolution: "@babel/plugin-proposal-export-default-from@npm:7.29.7"
+"@babel/plugin-proposal-export-default-from@npm:^7.29.15":
+  version: 7.29.15
+  resolution: "@babel/plugin-proposal-export-default-from@npm:7.29.15"
   dependencies:
     "@babel/helper-plugin-utils": "npm:^7.29.7"
   peerDependencies:
     "@babel/core": ^7.0.0-0
-  checksum: 10c0/4208f28549960372ec17422ff63fccde001fdaec322d1b5b602856088c883d8e7f22159737cd32a691a1d6153a269aa6228cd55d6a10693dfa584864138d8614
+  checksum: 10c0/ab30ad0e3537e55a2f7c8791749f8c1af5ca7876a913b16c10d73dea65cc7eae03c96e7eaa28f3bc55aa8499db0d60e572d3aa54df54a6967b8114e568b849d8
   languageName: node
   linkType: hard
 
@@ -2542,7 +2542,7 @@ __metadata:
   resolution: "mt-web-icons@workspace:."
   dependencies:
     "@babel/core": "npm:^7.29.7"
-    "@babel/plugin-proposal-export-default-from": "npm:^7.29.7"
+    "@babel/plugin-proposal-export-default-from": "npm:^7.29.15"
     "@babel/plugin-syntax-dynamic-import": "npm:^7.8.3"
     "@babel/plugin-transform-react-jsx": "npm:^7.29.7"
     "@babel/preset-env": "npm:^7.29.7"
