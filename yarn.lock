@@ -422,6 +422,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-plugin-utils@npm:^7.29.17":
+  version: 7.29.17
+  resolution: "@babel/helper-plugin-utils@npm:7.29.17"
+  checksum: 10c0/29ec715e6852a03f97f9ccb0245b10a4f4109b6c71f304f52561928f4935637417b5269babcc22bc119e100cb21350e3257cf3576b5621f6bbcf1c376ae8cc99
+  languageName: node
+  linkType: hard
+
 "@babel/helper-plugin-utils@npm:^7.29.7":
   version: 7.29.7
   resolution: "@babel/helper-plugin-utils@npm:7.29.7"
@@ -746,14 +753,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-proposal-export-default-from@npm:^7.29.15":
-  version: 7.29.15
-  resolution: "@babel/plugin-proposal-export-default-from@npm:7.29.15"
+"@babel/plugin-proposal-export-default-from@npm:^7.29.17":
+  version: 7.29.17
+  resolution: "@babel/plugin-proposal-export-default-from@npm:7.29.17"
   dependencies:
-    "@babel/helper-plugin-utils": "npm:^7.29.7"
+    "@babel/helper-plugin-utils": "npm:^7.29.17"
   peerDependencies:
     "@babel/core": ^7.0.0-0
-  checksum: 10c0/ab30ad0e3537e55a2f7c8791749f8c1af5ca7876a913b16c10d73dea65cc7eae03c96e7eaa28f3bc55aa8499db0d60e572d3aa54df54a6967b8114e568b849d8
+  checksum: 10c0/12728a0f1a303e7df732c65c27f3ce95546903e3f4190003f40ec6b13e57d2478af092dc846cf68fd51a1a239c962bef4ec152b722d45d9fcba2c16b01c84771
   languageName: node
   linkType: hard
 
@@ -2663,7 +2670,7 @@ __metadata:
   resolution: "mt-web-icons@workspace:."
   dependencies:
     "@babel/core": "npm:^7.29.7"
-    "@babel/plugin-proposal-export-default-from": "npm:^7.29.15"
+    "@babel/plugin-proposal-export-default-from": "npm:^7.29.17"
     "@babel/plugin-syntax-dynamic-import": "npm:^7.8.3"
     "@babel/plugin-transform-react-jsx": "npm:^7.29.7"
     "@babel/preset-env": "npm:^7.29.14"
